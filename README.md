@@ -41,13 +41,13 @@ This profile reflects consistent project work and preparation for **software eng
 
 ## Technical Experience & Projects
 
-**Internship – Frontend Developer**  
+-**Internship – Frontend Developer**  
 Worked on developing responsive user interfaces, implementing reusable components, and translating design requirements into functional web features.
 
-**Code-Kumbh Hackathon**  
+-**Code-Kumbh Hackathon**  
 Contributed as a frontend developer, building and optimizing UI components, managing state, and collaborating in a fast-paced, time-bound environment.
 
-**Projects & Applications**  
+-**Projects & Applications**  
 Built interactive web applications and developer portfolios using modern frontend frameworks and tools, with a focus on performance, accessibility, and clean code.
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
