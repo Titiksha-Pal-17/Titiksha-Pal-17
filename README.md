@@ -1,6 +1,6 @@
 # Hi I'm Titiksha Pal 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=600&height=55&lines=Designing+and+building+practical+full-stack+applications.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=700&height=55&lines=Designing+and+building+practical+full-stack+applications.)](https://git.io/typing-svg)
 
 Computer Science undergraduate with hands-on experience in **full-stack web development**.
 
