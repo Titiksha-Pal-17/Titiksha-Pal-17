@@ -10,7 +10,7 @@ My projects are developed **end-to-end**, from understanding the problem to ship
 
 Currently strengthening **Data Structures & Algorithms** and exploring **AI-driven applications**.
 
-This profile reflects consistent project work and preparation for **software engineering roles**.
+This profile reflects consistent project work and preparation for *software engineering roles*.
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
